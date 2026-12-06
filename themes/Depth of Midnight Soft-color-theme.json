@@ -74,7 +74,7 @@
     "editor.hoverHighlightBackground": "#54545DA0",
     "editor.rangeHighlightBackground": "#54545DA0",
     "editor.snippetTabstopHighlightBackground": "#6C997733",
-    "editor.foldBackground": "#202027",
+    "editor.foldBackground": "#54545D40",
     
     // Editor Cursor
     "editorCursor.foreground": "#D1B473",
@@ -122,11 +122,11 @@
     "editorWarning.foreground": "#C38967",
     "editorWarning.background": "#C3896720",
     "editorWarning.border": "#C3896750",
-    "editorInfo.foreground": "#77BCBF",
-    "editorInfo.background": "#77BCBF20",
-    "editorInfo.border": "#77BCBF50",
-    "editorHint.foreground": "#77BCBF",
-    "editorHint.border": "#77BCBF50",
+    "editorInfo.foreground": "#9BBABD",
+    "editorInfo.background": "#00000000",
+    "editorInfo.border": "#00000000",
+    "editorHint.foreground": "#9BBABD",
+    "editorHint.border": "#00000000",
     
     // ============================================================================
     // GUTTER AND OVERVIEW RULER
@@ -545,12 +545,12 @@
     // ============================================================================
     
     "merge.border": "#292931",
-    "merge.commonContentBackground": "#1B1B25",
-    "merge.commonHeaderBackground": "#292931",
-    "merge.currentContentBackground": "#1B1B25",
-    "merge.currentHeaderBackground": "#292931",
-    "merge.incomingContentBackground": "#1B1B25",
-    "merge.incomingHeaderBackground": "#292931",
+    "merge.commonContentBackground": "#54545D24",
+    "merge.commonHeaderBackground": "#54545D66",
+    "merge.currentContentBackground": "#6C997724",
+    "merge.currentHeaderBackground": "#6C997766",
+    "merge.incomingContentBackground": "#8CA3DE24",
+    "merge.incomingHeaderBackground": "#8CA3DE66",
     "mergeEditor.change.background": "#202027",
     "mergeEditor.change.word.background": "#2D2D32",
     "mergeEditor.conflict.unhandledFocused.border": "#C38967",
@@ -1065,8 +1065,6 @@
       "name": "SQL Keywords",
       "scope": [
         "keyword.other.DML",
-        "keyword.other.DDL",
-        "keyword.other.DCL",
         "keyword.other.order"
       ],
       "settings": {
@@ -1076,11 +1074,13 @@
     {
       "name": "SQL Create and Alias",
       "scope": [
+        "keyword.other.DDL",
+        "keyword.other.DCL",
         "keyword.other.alias",
         "keyword.other.create"
       ],
       "settings": {
-        "foreground": "#D6778A"
+        "foreground": "#77BCBF"
       }
     },
     
@@ -1137,16 +1137,16 @@
         "entity.other.attribute-name.class"
       ],
       "settings": {
-        "foreground": "#77BCBF"
+        "foreground": "#E6C593"
       }
     },
     {
-      "name": "CSS - ID (CSS IDs)",
+      "name": "CSS IDs",
       "scope": [
-        "source.sass keyword.control"
+        "entity.other.attribute-name.id"
       ],
       "settings": {
-        "foreground": "#D6778A"
+        "foreground": "#A6C0E5"
       }
     },
     
@@ -1342,16 +1342,6 @@
         "foreground": "#77BCBF"
       }
     },
-    {
-      "name": "Vue - Template Expressions",
-      "scope": [
-        "source.vue meta.embedded.expression",
-        "text.html.vue meta.embedded.expression"
-      ],
-      "settings": {
-        "foreground": "#E6C593"
-      }
-    },
     
     // ============================================================================
     // PYTHON
@@ -1395,7 +1385,7 @@
         "variable.language.special.cls.python"
       ],
       "settings": {
-        "foreground": "#D6778A"
+        "foreground": "#A8ABAE"
       }
     },
     {
@@ -1422,7 +1412,7 @@
         "support.type.exception.python"
       ],
       "settings": {
-        "foreground": "#C65959"
+        "foreground": "#E69D83"
       }
     },
     
